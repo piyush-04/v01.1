@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pt
+*.pth
+*.ckpt
+.DS_Store
+*.log
+raw/
+

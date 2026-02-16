@@ -1,0 +1,14 @@
+torch==2.2.2
+torchvision==0.17.2
+torchaudio==2.2.2
+timm==0.9.12
+transformers==4.39.3
+scikit-learn>=1.4.0
+opencv-python==4.9.0.80
+librosa==0.10.1
+streamlit==1.32.2
+ffmpeg-python==0.2.0
+numpy==1.26.4
+pandas==2.2.1
+tqdm==4.66.2
+Pillow==10.2.0

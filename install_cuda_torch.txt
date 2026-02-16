@@ -1,0 +1,16 @@
+To install CUDA-enabled PyTorch for GPU support:
+
+1. Uninstall current CPU-only PyTorch:
+   pip uninstall torch torchvision torchaudio
+
+2. Install CUDA-enabled PyTorch (for CUDA 11.8 or 12.1):
+   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+   
+   OR for CUDA 12.1:
+   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
+3. Verify installation:
+   python -c "import torch; print('CUDA available:', torch.cuda.is_available()); print('CUDA version:', torch.version.cuda)"
+
+Note: You have CUDA 13.0 driver, but PyTorch typically supports CUDA 11.8 or 12.1.
+Try CUDA 12.1 first, as it's backward compatible with CUDA 13.0 driver.
